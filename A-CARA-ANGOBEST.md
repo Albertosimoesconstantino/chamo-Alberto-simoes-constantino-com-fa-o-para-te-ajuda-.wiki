@@ -1,1 +1,1 @@
-A cara angobest é uma empresa de telecommunications propriamente é um canal de Tv com realidade no mundo e entertainment ! Muita diversão 
+A cara angobest é uma empresa de telecommunications propriamente é um canal de Tv com realidade no mundo e entertainment ! Muita diversão .foi Fundando 9-julho 2013 por jovem! Ceo:Alberto simoes constantino
